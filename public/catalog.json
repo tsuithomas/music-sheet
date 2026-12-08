@@ -1,0 +1,712 @@
+[
+  {
+    "id": "a-thousand-years-bb-trumpet",
+    "title": "A Thousand Years (Bb Trumpet)",
+    "file": "A Thousand Years - Christina Perri (YouTube).musicxml",
+    "level": "Advanced",
+    "songType": "Pop Music",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "Christina Perri & David Hodges · Range D4–D6 · 104 mm."
+  },
+  {
+    "id": "amazing-grace-bb-trumpet",
+    "title": "Amazing Grace (Bb Trumpet)",
+    "file": "Amazing Grace - arr. Tim Curd.musicxml",
+    "level": "Intermediate",
+    "songType": "Hymn",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "Traditional, arr. Tim Curd · Range B3–G5 · 53 mm."
+  },
+  {
+    "id": "america-the-beautiful-no-5",
+    "title": "America, The Beautiful (No. 5)",
+    "file": "America, The Beautiful - Samuel A. Ward (IMG_0542_mvt3).musicxml",
+    "level": "Intermediate",
+    "songType": "Folk & Patriotic",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "Samuel A. Ward · Range A3–Ab5 · 18 mm."
+  },
+  {
+    "id": "andante-from-a-major-symphony-no-68",
+    "title": "Andante from A Major Symphony (No. 68)",
+    "file": "Andante from A Major Symphony - Mendelssohn (IMG_3313_mvt2).musicxml",
+    "level": "Intermediate",
+    "songType": "Classic",
+    "ensemble": "Solo",
+    "defaultKey": "F major",
+    "notes": "Felix Mendelssohn · Range D4–Bb5 · 21 mm."
+  },
+  {
+    "id": "anthem-of-the-ussr-trumpet-score",
+    "title": "Anthem of the USSR (Trumpet Score)",
+    "file": "Anthem of the USSR (Trumpet Score) (IMG_0550).musicxml",
+    "level": "Beginner",
+    "songType": "Folk & Patriotic",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "Range C4–F5 · 23 mm."
+  },
+  {
+    "id": "as-the-deer-bb-trumpet",
+    "title": "As the Deer (Bb Trumpet)",
+    "file": "As the Deer - Martin Nystrom (YouTube).musicxml",
+    "level": "Advanced",
+    "songType": "Hymn",
+    "ensemble": "Solo",
+    "defaultKey": "D major",
+    "notes": "Martin Nystrom · Range F4–C7 · 39 mm."
+  },
+  {
+    "id": "assembly-no-5",
+    "title": "Assembly (No. 5)",
+    "file": "Assembly (IMG_0545_mvt3).musicxml",
+    "level": "Beginner",
+    "songType": "Practice Song",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "Traditional Bugle Call · Range D4–D5 · 10 mm."
+  },
+  {
+    "id": "battle-hymn-of-the-republic",
+    "title": "Battle Hymn of the Republic",
+    "file": "Battle Hymn of the Republic - William Steffe (IMG_0546_mvt2).musicxml",
+    "level": "Beginner",
+    "songType": "Hymn",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "William Steffe · Range E4–F5 · 17 mm."
+  },
+  {
+    "id": "call-it-a-day",
+    "title": "Call It A Day",
+    "file": "Call It A Day - Pam Wedgwood (IMG_0563).musicxml",
+    "level": "Intermediate",
+    "songType": "Jazz",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "Pam Wedgwood · Range D4–G5 · 41 mm."
+  },
+  {
+    "id": "call-to-the-colours-no-6",
+    "title": "Call to the Colours (No. 6)",
+    "file": "Call to the Colours (IMG_0545_mvt4).musicxml",
+    "level": "Beginner",
+    "songType": "Practice Song",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "Traditional Bugle Call · Range D4–E5 · 10 mm."
+  },
+  {
+    "id": "canon-dance-g5a7",
+    "title": "Canon Dance (G5A7)",
+    "file": "Canon Dance - Edward Gregson (IMG_9047).musicxml.xml",
+    "level": "Intermediate",
+    "songType": "Practice Song",
+    "ensemble": "Solo",
+    "defaultKey": "G major",
+    "notes": "Edward Gregson · Range C#4–Bb5 · 53 mm."
+  },
+  {
+    "id": "chanson-boheme-from-carmen",
+    "title": "Chanson Boheme (from Carmen)",
+    "file": "Chanson Boheme - Georges Bizet (PHOTO-2023-04-30-12-22-39).musicxml.xml",
+    "level": "Advanced",
+    "songType": "Classic",
+    "ensemble": "Solo",
+    "defaultKey": "F major",
+    "notes": "Georges Bizet · Range B3–C6 · 43 mm."
+  },
+  {
+    "id": "come-dance-with-me",
+    "title": "Come Dance With Me",
+    "file": "Come Dance With Me - Pam Wedgwood (IMG_0562).musicxml",
+    "level": "Intermediate",
+    "songType": "Jazz",
+    "ensemble": "Solo",
+    "defaultKey": "Eb major",
+    "notes": "Pam Wedgwood · Range F3–F#5 · 41 mm."
+  },
+  {
+    "id": "concert-etude-no-2",
+    "title": "Concert Etude No. 2",
+    "file": "Concert Etude No. 2.musicxml",
+    "level": "Advanced",
+    "songType": "Practice Song",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "Range B3–C6 · 50 mm."
+  },
+  {
+    "id": "dance-of-the-sugar-plum-fairy",
+    "title": "Dance of the Sugar Plum Fairy",
+    "file": "Dance of the Sugar Plum Fairy - Tchaikovsky (IMG_0459).musicxml",
+    "level": "Intermediate",
+    "songType": "Classic",
+    "ensemble": "Solo",
+    "defaultKey": "G major",
+    "notes": "Pyotr Ilyich Tchaikovsky · Range C#4–Ab5 · 40 mm."
+  },
+  {
+    "id": "deck-the-hall-trio",
+    "title": "Deck the Hall (Trio)",
+    "file": "Deck the Hall Trio (IMG_0547).musicxml",
+    "level": "Beginner",
+    "songType": "Christmas",
+    "ensemble": "Trio",
+    "defaultKey": "F major",
+    "notes": "Traditional Welsh · Range C#3–F4 · 12 mm."
+  },
+  {
+    "id": "dino-display",
+    "title": "Dino Display",
+    "file": "Dino Display (ca215077).musicxml.xml",
+    "level": "Beginner",
+    "songType": "Practice Song",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "ABRSM Grade 2 · Range C#3–C5 · 16 mm."
+  },
+  {
+    "id": "duet-no-6",
+    "title": "Duet (No. 6)",
+    "file": "Duet No. 6 - Hohmann (IMG_0543).musicxml",
+    "level": "Beginner",
+    "songType": "Practice Song",
+    "ensemble": "Duet",
+    "defaultKey": "C major",
+    "notes": "Christian Heinrich Hohmann · Range D3–E5 · 17 mm."
+  },
+  {
+    "id": "el-torero-the-bullfighter",
+    "title": "El Torero (The Bullfighter)",
+    "file": "El Torero (The Bullfighter) - Stanley F. Thomas.musicxml",
+    "level": "Beginner",
+    "songType": "Folk & Patriotic",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "Stanley F. Thomas · Range Eb4–E5 · 17 mm."
+  },
+  {
+    "id": "excerpt-before-andante-img-3313-mvt1",
+    "title": "Excerpt before Andante (IMG_3313 mvt1)",
+    "file": "Excerpt before Andante - Mendelssohn (IMG_3313_mvt1).musicxml",
+    "level": "Intermediate",
+    "songType": "Classic",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "Felix Mendelssohn · Range E4–G5 · 10 mm."
+  },
+  {
+    "id": "five-a-day-duet",
+    "title": "Five a Day (Duet)",
+    "file": "Five a Day - Dave McKeown.musicxml",
+    "level": "Beginner",
+    "songType": "Practice Song",
+    "ensemble": "Duet",
+    "defaultKey": "C major",
+    "notes": "Dave McKeown · Range A3–C5 · 25 mm."
+  },
+  {
+    "id": "four-notes-no-3",
+    "title": "Four Notes (No. 3)",
+    "file": "Four Notes (IMG_0545_mvt1).musicxml",
+    "level": "Beginner",
+    "songType": "Practice Song",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "Traditional Bugle Call · Range B3–C6 · 12 mm."
+  },
+  {
+    "id": "french-folk-song",
+    "title": "French Folk Song",
+    "file": "French Folk Song (IMG_0541_mvt1).musicxml",
+    "level": "Beginner",
+    "songType": "Folk & Patriotic",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "Traditional · Range C4–C5 · 15 mm."
+  },
+  {
+    "id": "gabriel-s-oboe-bb-trumpet",
+    "title": "Gabriel's Oboe (Bb Trumpet)",
+    "file": "Gabriel_s Oboe - Ennio Morricone.musicxml",
+    "level": "Intermediate",
+    "songType": "Film & Anime",
+    "ensemble": "Solo",
+    "defaultKey": "Bb major",
+    "notes": "Ennio Morricone · Range B3–F#5 · 37 mm."
+  },
+  {
+    "id": "gaily-the-troubadour-no-6",
+    "title": "Gaily The Troubadour (No. 6)",
+    "file": "Gaily The Troubadour (IMG_0537_mvt2).musicxml",
+    "level": "Beginner",
+    "songType": "Folk & Patriotic",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "Thomas Haynes Bayly · Range C4–E5 · 13 mm."
+  },
+  {
+    "id": "geared-up",
+    "title": "Geared Up",
+    "file": "Geared Up (ca215077).musicxml.xml",
+    "level": "Beginner",
+    "songType": "Practice Song",
+    "ensemble": "Solo",
+    "defaultKey": "F major",
+    "notes": "ABRSM Grade 2 · Range B3–C5 · 24 mm."
+  },
+  {
+    "id": "home-on-the-range",
+    "title": "Home on the Range",
+    "file": "Home on the Range (IMG_0541_mvt2).musicxml",
+    "level": "Beginner",
+    "songType": "Folk & Patriotic",
+    "ensemble": "Solo",
+    "defaultKey": "F major",
+    "notes": "Daniel E. Kelley · Range C4–C5 · 19 mm."
+  },
+  {
+    "id": "how-great-thou-art-bb-trumpet-duet",
+    "title": "How Great Thou Art (Bb Trumpet Duet)",
+    "file": "How Great Thou Art (Bb Trumpet Duet).musicxml",
+    "level": "Beginner",
+    "songType": "Hymn",
+    "ensemble": "Duet",
+    "defaultKey": "C major",
+    "notes": "Carl Boberg / Stuart K. Hine · Range D4–Bb4 · 19 mm."
+  },
+  {
+    "id": "hungarian-dance",
+    "title": "Hungarian Dance",
+    "file": "Hungarian Dance (IMG_9583).musicxml",
+    "level": "Advanced",
+    "songType": "Classic",
+    "ensemble": "Solo",
+    "defaultKey": "G major",
+    "notes": "Range B3–C6 · 31 mm."
+  },
+  {
+    "id": "il-furioso-no-46",
+    "title": "Il Furioso (No. 46)",
+    "file": "Il Furioso - Donizetti (IMG_3312_mvt1).musicxml",
+    "level": "Intermediate",
+    "songType": "Classic",
+    "ensemble": "Solo",
+    "defaultKey": "Eb major",
+    "notes": "Gaetano Donizetti · Range C#4–Eb5 · 10 mm."
+  },
+  {
+    "id": "il-furioso-romance-donizetti",
+    "title": "Il Furioso Romance - Donizetti",
+    "file": "Il Furioso Romance - Donizetti (IMG_3312_mvt2).musicxml",
+    "level": "Advanced",
+    "songType": "Classic",
+    "ensemble": "Solo",
+    "defaultKey": "G major",
+    "notes": "Donizetti · Range E4–C6 · 17 mm."
+  },
+  {
+    "id": "in-christ-alone-duet",
+    "title": "In Christ Alone Duet",
+    "file": "In Christ Alone Duet.musicxml",
+    "level": "Beginner",
+    "songType": "Hymn",
+    "ensemble": "Duet",
+    "defaultKey": "Bb major",
+    "notes": "Range C#3–F#4 · 19 mm."
+  },
+  {
+    "id": "in-the-mood",
+    "title": "In the Mood",
+    "file": "In the Mood - Joe Garland (IMG_0358).musicxml",
+    "level": "Intermediate",
+    "songType": "Jazz",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "Joe Garland · Range B3–D5 · 41 mm."
+  },
+  {
+    "id": "joy-to-the-world-duet",
+    "title": "Joy to the World (Duet)",
+    "file": "Joy to the World Duet - Handel (IMG_0546_mvt1).musicxml",
+    "level": "Beginner",
+    "songType": "Christmas",
+    "ensemble": "Duet",
+    "defaultKey": "C major",
+    "notes": "George Frideric Handel · Range B3–E4 · 19 mm."
+  },
+  {
+    "id": "jumping-jack-rap",
+    "title": "Jumping Jack Rap",
+    "file": "Jumping Jack Rap (ca215077).musicxml.xml",
+    "level": "Beginner",
+    "songType": "Practice Song",
+    "ensemble": "Solo",
+    "defaultKey": "G major",
+    "notes": "ABRSM Grade 2 · Range Eb4–A4 · 12 mm."
+  },
+  {
+    "id": "la-cenerentola-no-61",
+    "title": "La Cenerentola (No. 61)",
+    "file": "La Cenerentola - Rossini (IMG_3311).musicxml",
+    "level": "Beginner",
+    "songType": "Classic",
+    "ensemble": "Solo",
+    "defaultKey": "Bb major",
+    "notes": "Gioachino Rossini · Range B3–F5 · 23 mm."
+  },
+  {
+    "id": "little-study-no-4",
+    "title": "Little Study (No. 4)",
+    "file": "Little Study - Wohlfahrt.musicxml",
+    "level": "Beginner",
+    "songType": "Practice Song",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "Franz Wohlfahrt · Range D4–E5 · 25 mm."
+  },
+  {
+    "id": "my-heart-will-go-on-bb-trumpet-duet",
+    "title": "My Heart Will Go On (Bb Trumpet Duet)",
+    "file": "My Heart Will Go On Duet - James Horner.musicxml",
+    "level": "Advanced",
+    "songType": "Film & Anime",
+    "ensemble": "Duet",
+    "defaultKey": "Bb major",
+    "notes": "James Horner · Range B2–C6 · 90 mm."
+  },
+  {
+    "id": "my-neighbor-totoro-1st-trumpet",
+    "title": "My Neighbor Totoro (1st Trumpet)",
+    "file": "My Neighbor Totoro 1st Trumpet - Joe Hisaishi.musicxml",
+    "level": "Advanced",
+    "songType": "Film & Anime",
+    "ensemble": "Solo",
+    "defaultKey": "G major",
+    "notes": "Joe Hisaishi, arr. Yo Goto · Range B3–Bb5 · 236 mm."
+  },
+  {
+    "id": "my-neighbor-totoro-2nd-trumpet",
+    "title": "My Neighbor Totoro (2nd Trumpet)",
+    "file": "My Neighbor Totoro 2nd Trumpet - Joe Hisaishi.musicxml",
+    "level": "Intermediate",
+    "songType": "Film & Anime",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "Joe Hisaishi, arr. Yo Goto · Range B3–G5 · 85 mm."
+  },
+  {
+    "id": "a-cruel-angel-s-thesis-evangelion-trio",
+    "title": "A Cruel Angel's Thesis (Evangelion Trio)",
+    "file": "Neon Genesis Evangelion Opening Trio.musicxml",
+    "level": "Advanced",
+    "songType": "Film & Anime",
+    "ensemble": "Trio",
+    "defaultKey": "Bb major",
+    "notes": "Hidetoshi Sato, arr. Hiroki Takahashi · Range B2–Ab5 · 39 mm."
+  },
+  {
+    "id": "o-holy-night-traditional",
+    "title": "O Holy Night - Traditional",
+    "file": "O Holy Night - Traditional (IMG_6275).musicxml",
+    "level": "Intermediate",
+    "songType": "Christmas",
+    "ensemble": "Duet",
+    "defaultKey": "C major",
+    "notes": "Traditional · Range Eb3–A4 · 40 mm."
+  },
+  {
+    "id": "o-little-town-of-bethlehem-trio",
+    "title": "O Little Town of Bethlehem (Trio)",
+    "file": "O Little Town of Bethlehem Trio (IMG_0556).musicxml",
+    "level": "Intermediate",
+    "songType": "Christmas",
+    "ensemble": "Trio",
+    "defaultKey": "G major",
+    "notes": "Lewis H. Redner · Range B3–Ab5 · 15 mm."
+  },
+  {
+    "id": "old-english-song-no-5",
+    "title": "Old English Song (No. 5)",
+    "file": "Old English Song (IMG_0537_mvt1).musicxml",
+    "level": "Beginner",
+    "songType": "Folk & Patriotic",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "Traditional · Range C4–G4 · 7 mm."
+  },
+  {
+    "id": "play-1946-from-for-children-vol-i",
+    "title": "Play (1946, from For Children Vol. I)",
+    "file": "Play - Bela Bartok (IMG_4834).musicxml.xml",
+    "level": "Intermediate",
+    "songType": "Classic",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "Bela Bartok · Range C4–D5 · 52 mm."
+  },
+  {
+    "id": "raiders-march-bb-trumpet",
+    "title": "Raiders March (Bb Trumpet)",
+    "file": "Raiders March - John Williams (IMG_0356_0357).musicxml",
+    "level": "Beginner",
+    "songType": "Film & Anime",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "John Williams · Range D4–F5 · 33 mm."
+  },
+  {
+    "id": "reveille-no-4",
+    "title": "Reveille (No. 4)",
+    "file": "Reveille (IMG_0545_mvt2).musicxml",
+    "level": "Beginner",
+    "songType": "Practice Song",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "Traditional Bugle Call · Range C#4–C6 · 14 mm."
+  },
+  {
+    "id": "santa-lucia-duet",
+    "title": "Santa Lucia (Duet)",
+    "file": "Santa Lucia Duet (IMG_0544).musicxml",
+    "level": "Beginner",
+    "songType": "Folk & Patriotic",
+    "ensemble": "Duet",
+    "defaultKey": "C major",
+    "notes": "Traditional · Range B3–F5 · 19 mm."
+  },
+  {
+    "id": "scarborough-fair-epic-version",
+    "title": "Scarborough Fair (Epic Version)",
+    "file": "Scarborough Fair (Epic Version) - arr. R. Shaw (IMG_0458).musicxml",
+    "level": "Advanced",
+    "songType": "Folk & Patriotic",
+    "ensemble": "Solo",
+    "defaultKey": "F major",
+    "notes": "Trad., arr. R. Shaw · Range C#3–B5 · 61 mm."
+  },
+  {
+    "id": "school-song",
+    "title": "School Song",
+    "file": "School Song - Chi Lok Anderson Ngai (IMG_2218).musicxml",
+    "level": "Intermediate",
+    "songType": "Folk & Patriotic",
+    "ensemble": "Solo",
+    "defaultKey": "Eb major",
+    "notes": "Lyrics by Chi Lok Anderson Ngai · Range E1–Bb4 · 28 mm."
+  },
+  {
+    "id": "share-my-yoke-cornet-solo",
+    "title": "Share My Yoke (Cornet Solo)",
+    "file": "Share My Yoke - Joy Webb arr. Ivor Bosanko (IMG_8157).musicxml",
+    "level": "Intermediate",
+    "songType": "Hymn",
+    "ensemble": "Solo",
+    "defaultKey": "G major",
+    "notes": "Joy Webb, arr. Ivor Bosanko · Range D4–Ab5 · 39 mm."
+  },
+  {
+    "id": "silent-night-franz-gruber",
+    "title": "Silent Night - Franz Gruber",
+    "file": "Silent Night - Franz Gruber (IMG_6277).musicxml",
+    "level": "Beginner",
+    "songType": "Christmas",
+    "ensemble": "Duet",
+    "defaultKey": "C major",
+    "notes": "Franz Gruber · Range B3–F5 · 13 mm."
+  },
+  {
+    "id": "skipping-along-duet",
+    "title": "Skipping Along (Duet)",
+    "file": "Skipping Along Duet - C.P.H. (IMG_0553).musicxml",
+    "level": "Beginner",
+    "songType": "Practice Song",
+    "ensemble": "Duet",
+    "defaultKey": "C major",
+    "notes": "C. P. H. · Range C#4–Bb4 · 14 mm."
+  },
+  {
+    "id": "somewhere-over-the-rainbow-harold-arlen",
+    "title": "Somewhere Over the Rainbow - Harold Arlen",
+    "file": "Somewhere Over the Rainbow - Harold Arlen (IMG_0644).musicxml",
+    "level": "Intermediate",
+    "songType": "Film & Anime",
+    "ensemble": "Solo",
+    "defaultKey": "D major",
+    "notes": "Harold Arlen · Range Eb4–Bb5 · 21 mm."
+  },
+  {
+    "id": "spanish-flea",
+    "title": "Spanish Flea",
+    "file": "Spanish Flea - Herb Alpert (IMG_0283).musicxml",
+    "level": "Intermediate",
+    "songType": "Pop Music",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "Herb Alpert · Range C#4–Ab5 · 11 mm."
+  },
+  {
+    "id": "summer-nights",
+    "title": "Summer Nights",
+    "file": "Summer Nights - Pam Wedgwood (IMG_0561).musicxml",
+    "level": "Beginner",
+    "songType": "Jazz",
+    "ensemble": "Solo",
+    "defaultKey": "G major",
+    "notes": "Pam Wedgwood · Range B3–B4 · 17 mm."
+  },
+  {
+    "id": "survivor-pam-wedgwood",
+    "title": "Survivor - Pam Wedgwood",
+    "file": "Survivor - Pam Wedgwood (IMG_0560).musicxml",
+    "level": "Advanced",
+    "songType": "Jazz",
+    "ensemble": "Solo",
+    "defaultKey": "F major",
+    "notes": "Pam Wedgwood · Range C#4–A5 · 44 mm."
+  },
+  {
+    "id": "swing-low-sweet-chariot-la-bamba-duets",
+    "title": "Swing Low Sweet Chariot & La Bamba Duets",
+    "file": "Swing Low Sweet Chariot & La Bamba Duets (IMG_0456).musicxml",
+    "level": "Intermediate",
+    "songType": "Hymn",
+    "ensemble": "Duet",
+    "defaultKey": "F major",
+    "notes": "Range C4–C5 · 35 mm."
+  },
+  {
+    "id": "tequila-sunrise",
+    "title": "Tequila Sunrise",
+    "file": "Tequila Sunrise.musicxml",
+    "level": "Beginner",
+    "songType": "Pop Music",
+    "ensemble": "Solo",
+    "defaultKey": "G major",
+    "notes": "Range Ab4–C5 · 25 mm."
+  },
+  {
+    "id": "the-caisson-song",
+    "title": "The Caisson Song",
+    "file": "The Caisson Song - Maj. E. L. Gruber (IMG_0538).musicxml",
+    "level": "Intermediate",
+    "songType": "Folk & Patriotic",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "Maj. E. L. Gruber · Range G3–C5 · 36 mm."
+  },
+  {
+    "id": "the-first-noel",
+    "title": "The First Noel",
+    "file": "The First Noel (IMG_6278).musicxml",
+    "level": "Intermediate",
+    "songType": "Christmas",
+    "ensemble": "Duet",
+    "defaultKey": "Eb major",
+    "notes": "Range B2–Eb5 · 26 mm."
+  },
+  {
+    "id": "the-silent-lake-1940-from-duets-for-children",
+    "title": "The Silent Lake (1940, from Duets for Children)",
+    "file": "The Silent Lake - William Walton (IMG_8359).musicxml.xml",
+    "level": "Beginner",
+    "songType": "Classic",
+    "ensemble": "Duet",
+    "defaultKey": "C major",
+    "notes": "William Walton · Range C4–A4 · 33 mm."
+  },
+  {
+    "id": "the-star-spangled-banner-arr-mike-story",
+    "title": "The Star Spangled Banner - arr. Mike Story",
+    "file": "The Star Spangled Banner - arr. Mike Story (YouTube).musicxml",
+    "level": "Intermediate",
+    "songType": "Folk & Patriotic",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "arr. Mike Story · Range G4–F5 · 38 mm."
+  },
+  {
+    "id": "the-turkey-no-22",
+    "title": "The Turkey (No. 22)",
+    "file": "The Turkey No. 22 (IMG_8246).musicxml.xml",
+    "level": "Advanced",
+    "songType": "Practice Song",
+    "ensemble": "Solo",
+    "defaultKey": "A major",
+    "notes": "Range E4–C6 · 24 mm."
+  },
+  {
+    "id": "totoro-suite-sanpo-the-village-in-may",
+    "title": "Totoro Suite (Sanpo / The Village in May)",
+    "file": "Totoro Suite - Sanpo & The Village in May (IMG_8714).musicxml",
+    "level": "Intermediate",
+    "songType": "Film & Anime",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "Joe Hisaishi, arr. Ms. Trumpet · Range Eb4–Bb5 · 37 mm."
+  },
+  {
+    "id": "unknown-1-flat-4-4-continuation",
+    "title": "Unknown 1-Flat 4-4 Continuation",
+    "file": "Unknown 1-Flat 4-4 Continuation (IMG_0559).musicxml",
+    "level": "Beginner",
+    "songType": "Other",
+    "ensemble": "Solo",
+    "defaultKey": "F major",
+    "notes": "Range G4–Bb4 · 33 mm."
+  },
+  {
+    "id": "amazing-grace-3-4-arrangement",
+    "title": "Amazing Grace (3/4 Arrangement)",
+    "file": "Unknown 2-Flat 3-4 Piece (IMG_0493).musicxml",
+    "level": "Advanced",
+    "songType": "Hymn",
+    "ensemble": "Solo",
+    "defaultKey": "Bb major",
+    "notes": "Identified from melody: Amazing Grace (3/4) · Range C4–C6 · 34 mm."
+  },
+  {
+    "id": "unknown-3-flat-piece",
+    "title": "Unknown 3-Flat Piece",
+    "file": "Unknown 3-Flat Piece.musicxml",
+    "level": "Intermediate",
+    "songType": "Other",
+    "ensemble": "Solo",
+    "defaultKey": "Eb major",
+    "notes": "Range B3–Ab5 · 49 mm."
+  },
+  {
+    "id": "deck-the-halls-duet-arr-edward-r-lewis",
+    "title": "Deck the Halls (Duet, arr. Edward R. Lewis)",
+    "file": "Unknown Duet (mm.10-26) - Edward R. Lewis (IMG_5901_5902).musicxml.xml",
+    "level": "Beginner",
+    "songType": "Christmas",
+    "ensemble": "Duet",
+    "defaultKey": "F major",
+    "notes": "Identified from melody: Deck the Halls (mm. 10–26) · Edward R. Lewis · Range B2–Bb4 · 17 mm."
+  },
+  {
+    "id": "we-wish-you-a-merry-christmas-traditional",
+    "title": "We Wish You a Merry Christmas - Traditional",
+    "file": "We Wish You a Merry Christmas - Traditional (IMG_6276).musicxml",
+    "level": "Beginner",
+    "songType": "Christmas",
+    "ensemble": "Duet",
+    "defaultKey": "G major",
+    "notes": "Traditional · Range G3–C5 · 18 mm."
+  },
+  {
+    "id": "you-raise-me-up-bb-trumpet",
+    "title": "You Raise Me Up (Bb Trumpet)",
+    "file": "You Raise Me Up - Rolf Lovland (YouTube).musicxml",
+    "level": "Advanced",
+    "songType": "Pop Music",
+    "ensemble": "Solo",
+    "defaultKey": "F major",
+    "notes": "Rolf Lovland · Range B3–Bb5 · 48 mm."
+  }
+]

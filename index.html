@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b45309'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-size='34' fill='%23ffffff'%3E%E2%99%AB%3C/text%3E%3C/svg%3E"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trumpet Sheet Music Reader</title>
+  </head>
+  <body class="bg-[#F8F7F4] text-stone-900 antialiased">
+    <div id="root"></div>
+    <script>
+      if (window.location.protocol === 'file:') {
+        window.addEventListener('DOMContentLoaded', function () {
+          setTimeout(function () {
+            var root = document.getElementById('root');
+            if (root && !root.hasChildNodes()) {
+              root.innerHTML =
+                '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;background:#F8F7F4;color:#1C1917;">' +
+                '<div style="max-width:520px;background:#fff;border:1px solid #E7E5E0;border-radius:16px;padding:28px;box-shadow:0 8px 30px rgba(0,0,0,0.06);">' +
+                '<h1 style="margin:0 0 8px;font-size:20px;font-weight:700;">Trumpet Sheet Music Reader</h1>' +
+                '<p style="margin:0 0 16px;font-size:14px;line-height:1.6;color:#57534E;">瀏覽器基於安全限制（CORS），無法直接透過 <code>file://</code> 載入樂譜檔案與 Verovio 引擎。請使用本地伺服器開啟：</p>' +
+                '<pre style="margin:0 0 14px;padding:12px 14px;background:#1C1917;color:#F5F5F4;border-radius:10px;font-size:13px;overflow-x:auto;">npm run preview</pre>' +
+                '<p style="margin:0;font-size:13px;color:#78716C;">或在專案資料夾執行 <code>python3 -m http.server -d dist 4173</code>，然後開啟 <code>http://localhost:4173</code>。</p>' +
+                '</div></div>';
+            }
+          }, 800);
+        });
+      }
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f7f4;
+    color: #1c1917;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+}
+
+/* Verovio sheet music SVG styling */
+.sheet-svg-page svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.sheet-interactive-view .note,
+.sheet-interactive-fingering .note,
+.sheet-interactive-octave .note {
+  cursor: pointer;
+  transition: fill 120ms ease, opacity 120ms ease;
+}
+
+/* Verovio fills noteheads via inherited `fill` and strokes stems with `currentColor`,
+   so each highlight sets both to colour the whole note. */
+.sheet-interactive-view .note:hover {
+  fill: #059669;
+  color: #059669;
+}
+
+.sheet-interactive-fingering .note:hover {
+  fill: #b45309;
+  color: #b45309;
+}
+
+.sheet-interactive-octave .note:hover {
+  fill: #2563eb;
+  color: #2563eb;
+}
+
+.note.note-octave-down {
+  fill: #2563eb;
+  color: #2563eb;
+}
+
+.note.note-has-fingering {
+  fill: #92400e;
+  color: #92400e;
+}
+
+.note.note-octave-down.note-has-fingering {
+  fill: #4f46e5;
+  color: #4f46e5;
+}
+
+.note.note-start-cursor {
+  fill: #059669 !important;
+  color: #059669 !important;
+}
+
+.note.note-playing {
+  fill: #d97706 !important;
+  color: #d97706 !important;
+  filter: drop-shadow(0 0 6px rgba(217, 119, 6, 0.55));
+}
+
+.trumpet-fingering-label {
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Rounded', 'Segoe UI', sans-serif;
+  font-weight: 700;
+  fill: #b45309;
+  pointer-events: none;
+  user-select: none;
+}
+
+.trumpet-octave-badge {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-weight: 700;
+  font-style: italic;
+  fill: #2563eb;
+  pointer-events: none;
+  user-select: none;
+}
