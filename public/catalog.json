@@ -170,6 +170,16 @@
     "notes": "ABRSM Grade 2 · Range C#3–C5 · 16 mm."
   },
   {
+    "id": "do-you-hear-the-people-sing-les-mis-rables",
+    "title": "Do You Hear the People Sing (Les Misérables)",
+    "file": "Do You Hear the People Sing (Les Miserables) - Claude-Michel Schonberg.musicxml",
+    "level": "Advanced",
+    "songType": "Film & Anime",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "Claude-Michel Schönberg, arr. Kayl Kuo · Range F4–C6 · 37 mm."
+  },
+  {
     "id": "duet-no-6",
     "title": "Duet (No. 6)",
     "file": "Duet No. 6 - Hohmann (IMG_0543).musicxml",
@@ -348,6 +358,16 @@
     "ensemble": "Solo",
     "defaultKey": "G major",
     "notes": "ABRSM Grade 2 · Range Eb4–A4 · 12 mm."
+  },
+  {
+    "id": "jurassic-park",
+    "title": "Jurassic Park",
+    "file": "Jurassic Park - John Williams (arr. L.R.).musicxml",
+    "level": "Intermediate",
+    "songType": "Film & Anime",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "John Williams, arr. L.R. · Range B2–C5 · 71 mm."
   },
   {
     "id": "la-cenerentola-no-61",

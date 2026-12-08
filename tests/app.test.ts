@@ -19,8 +19,8 @@ const SHEETS_DIR = path.join(PUBLIC_DIR, 'sheets');
 describe('dist/catalog.json integrity (merged scores & identified pieces)', () => {
   const catalog: CatalogEntry[] = JSON.parse(fs.readFileSync(CATALOG_PATH, 'utf-8'));
 
-  it('contains all 71 merged songs with valid schema and existing sheet files', () => {
-    expect(catalog.length).toBe(71);
+  it('contains all 73 merged songs with valid schema and existing sheet files', () => {
+    expect(catalog.length).toBe(73);
 
     for (const entry of catalog) {
       expect(entry.id).toBeTruthy();

@@ -223,7 +223,7 @@ export function classifySongType(fileName, title, creators = []) {
 
   // Film & Anime Soundtrack
   if (
-    /gabriel'?s oboe|morricone|my heart will go on|james horner|totoro|hisaishi|evangelion|cruel angel|raiders march|john williams|somewhere over the rainbow|harold arlen/.test(
+    /gabriel'?s oboe|morricone|my heart will go on|james horner|totoro|hisaishi|evangelion|cruel angel|raiders march|jurassic park|john williams|les mis|people sing|sch[oö]nberg|somewhere over the rainbow|harold arlen/.test(
       text
     )
   ) {
