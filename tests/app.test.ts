@@ -236,3 +236,90 @@ describe('MusicXML preprocessing and Verovio WASM rendering', () => {
     expect(hymns.every(h => h.songType === 'Hymn')).toBe(true);
   });
 });
+
+describe('Tied-note playback merging (sustain without re-articulation)', () => {
+  it('detects 2-note and 3-note ties, same-pitch OCR slurs, and ignores different-pitch slurs', async () => {
+    const { parseTiedContinuationIds, mergeTiedNotes } = await import('../src/audio/scorePlayer');
+
+    const sampleXml = `
+      <score-partwise>
+        <part id="P1">
+          <measure number="1">
+            <note id="n1"><pitch><step>E</step><octave>4</octave></pitch><voice>1</voice><tie type="start"/></note>
+            <note id="n2"><pitch><step>E</step><octave>4</octave></pitch><voice>1</voice><tie type="stop"/><tie type="start"/></note>
+          </measure>
+          <measure number="2">
+            <note id="n3"><pitch><step>E</step><octave>4</octave></pitch><voice>1</voice><tie type="stop"/></note>
+            <note id="n4"><pitch><step>G</step><octave>4</octave></pitch><voice>1</voice><notations><slur type="start"/></notations></note>
+            <note id="n5"><pitch><step>G</step><octave>4</octave></pitch><voice>1</voice><notations><slur type="stop"/></notations></note>
+            <note id="n6"><pitch><step>A</step><octave>4</octave></pitch><voice>1</voice><notations><slur type="start"/></notations></note>
+            <note id="n7"><pitch><step>B</step><octave>4</octave></pitch><voice>1</voice><notations><slur type="stop"/></notations></note>
+          </measure>
+        </part>
+      </score-partwise>
+    `;
+
+    const tiedIds = parseTiedContinuationIds(sampleXml);
+    expect(tiedIds.has('n1')).toBe(false);
+    expect(tiedIds.has('n2')).toBe(true);
+    expect(tiedIds.has('n3')).toBe(true);
+    expect(tiedIds.has('n4')).toBe(false);
+    expect(tiedIds.has('n5')).toBe(true); // same-pitch adjacent slur treated as tie
+    expect(tiedIds.has('n6')).toBe(false);
+    expect(tiedIds.has('n7')).toBe(false); // different-pitch slur stays articulated
+
+    const notes = [
+      { noteId: 'n1', midiPitch: 64, startQstamp: 0, endQstamp: 0.25, measureNumber: 1 },
+      { noteId: 'n2', midiPitch: 64, startQstamp: 0.25, endQstamp: 1.0, measureNumber: 1 },
+      { noteId: 'n3', midiPitch: 64, startQstamp: 1.0, endQstamp: 2.0, measureNumber: 2 },
+      { noteId: 'n4', midiPitch: 67, startQstamp: 2.0, endQstamp: 3.0, measureNumber: 2 },
+      { noteId: 'n5', midiPitch: 67, startQstamp: 3.0, endQstamp: 4.0, measureNumber: 2 },
+      { noteId: 'n6', midiPitch: 69, startQstamp: 4.0, endQstamp: 4.5, measureNumber: 2 },
+      { noteId: 'n7', midiPitch: 71, startQstamp: 4.5, endQstamp: 5.0, measureNumber: 2 },
+    ];
+
+    mergeTiedNotes(notes, tiedIds);
+
+    // 3-note E4 chain: n1 sustains through n3; n2 & n3 are continuations with chainEnd for mid-tie starts
+    expect(notes[0].isTiedContinuation).toBe(false);
+    expect(notes[0].audioEndQstamp).toBe(2.0);
+    expect(notes[1].isTiedContinuation).toBe(true);
+    expect(notes[1].audioEndQstamp).toBe(2.0);
+    expect(notes[2].isTiedContinuation).toBe(true);
+    expect(notes[2].audioEndQstamp).toBe(2.0);
+
+    // Same-pitch OCR slur G4 -> G4 merged
+    expect(notes[3].isTiedContinuation).toBe(false);
+    expect(notes[3].audioEndQstamp).toBe(4.0);
+    expect(notes[4].isTiedContinuation).toBe(true);
+
+    // Different-pitch slur A4 -> B4 not merged
+    expect(notes[5].isTiedContinuation).toBe(false);
+    expect(notes[5].audioEndQstamp).toBe(4.5);
+    expect(notes[6].isTiedContinuation).toBe(false);
+    expect(notes[6].audioEndQstamp).toBe(5.0);
+  });
+
+  it('merges tied notes on a real MusicXML score (Jurassic Park) through Verovio', async () => {
+    const xml = fs.readFileSync(
+      path.join(SHEETS_DIR, 'Jurassic Park - John Williams (arr. L.R.).musicxml'),
+      'utf-8'
+    );
+    const processed = preprocess(xml, {
+      measuresPerRow: 'Auto',
+      octaveDownNoteIds: new Set(),
+    });
+    const tk = await initVerovio();
+    renderPagesToSvg(tk, processed, { containerWidth: 1000, transpose: 0, measuresPerRow: 'Auto' });
+
+    const { buildPlaybackScore } = await import('../src/audio/scorePlayer');
+    const score = buildPlaybackScore(tk, processed);
+
+    const continuations = score.notes.filter(n => n.isTiedContinuation);
+    const extendedRoots = score.notes.filter(
+      n => !n.isTiedContinuation && (n.audioEndQstamp ?? n.endQstamp) > n.endQstamp
+    );
+    expect(continuations.length).toBeGreaterThan(10);
+    expect(extendedRoots.length).toBeGreaterThan(10);
+  });
+});

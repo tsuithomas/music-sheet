@@ -10,6 +10,10 @@ export interface PlayableNote {
   startQstamp: number;
   endQstamp: number;
   measureNumber: number; // Printed measure number
+  /** Extended end time (in quarter notes) across any tied continuation notes */
+  audioEndQstamp?: number;
+  /** True when this notehead is the 2nd+ note of a same-pitch tie and should not re-articulate */
+  isTiedContinuation?: boolean;
 }
 
 export interface MeasurePoint {
@@ -42,6 +46,115 @@ interface MeasureRepeatInfo {
   backward: boolean;
   times: number;
   endings: number[]; // e.g. [1] or [2]
+}
+
+/**
+ * Identify note IDs in MusicXML that are tied continuations of an immediately preceding
+ * same-pitch note: standard <tie>/<tied> elements as well as OCR-encoded same-pitch <slur>
+ * pairs between adjacent notes in the same voice.
+ */
+export function parseTiedContinuationIds(xml: string): Set<string> {
+  const result = new Set<string>();
+  if (!xml) return result;
+
+  const partRegex = /<part\b[^>]*>([\s\S]*?)<\/part>/gi;
+  const parts: string[] = [];
+  for (const pm of xml.matchAll(partRegex)) { parts.push(pm[1]); }
+  if (parts.length === 0) parts.push(xml);
+
+  const noteRegex = /<note\b([^>]*)>([\s\S]*?)<\/note>/gi;
+
+  for (const partBody of parts) {
+    const prevByVoice = new Map<string, { pitchKey: string; tieStart: boolean; slurStart: boolean }>();
+
+    for (const nm of partBody.matchAll(noteRegex)) {
+      const attrs = nm[1];
+      const body = nm[2];
+
+      if (/<grace\b/i.test(body)) continue;
+
+      const voiceMatch = body.match(/<voice>\s*([^<]+?)\s*<\/voice>/i);
+      const voice = voiceMatch ? voiceMatch[1].trim() : '1';
+
+      if (/<rest\b/i.test(body)) {
+        prevByVoice.delete(voice);
+        continue;
+      }
+
+      const stepMatch = body.match(/<step>\s*([A-G])\s*<\/step>/i);
+      const octMatch = body.match(/<octave>\s*(-?\d+)\s*<\/octave>/i);
+      if (!stepMatch || !octMatch) continue;
+
+      const alterMatch = body.match(/<alter>\s*(-?\d+(?:\.\d+)?)\s*<\/alter>/i);
+      const pitchKey = `${stepMatch[1].toUpperCase()}:${alterMatch ? alterMatch[1] : '0'}:${octMatch[1]}`;
+
+      const idMatch = attrs.match(/\b(?:xml:)?id="([^"]+)"/i);
+      const noteId = idMatch ? idMatch[1] : '';
+
+      const tieStart = /<(?:tie|tied)\b[^>]*type="start"/i.test(body);
+      const tieStop = /<(?:tie|tied)\b[^>]*type="stop"/i.test(body);
+      const slurStart = /<slur\b[^>]*type="start"/i.test(body);
+      const slurStop = /<slur\b[^>]*type="stop"/i.test(body);
+      const isChord = /<chord\b/i.test(body);
+
+      const prev = prevByVoice.get(voice);
+      const sameAsPrev = prev !== undefined && prev.pitchKey === pitchKey;
+
+      if (noteId) {
+        const isTied = tieStop || (sameAsPrev && (prev.tieStart || (prev.slurStart && slurStop)));
+        if (isTied) {
+          result.add(noteId);
+        }
+      }
+
+      if (!isChord) {
+        prevByVoice.set(voice, { pitchKey, tieStart, slurStart });
+      }
+    }
+  }
+
+  return result;
+}
+
+/**
+ * Merge tied continuation notes onto their root note's `audioEndQstamp` so playback sustains
+ * continuously without re-articulating, while keeping every visual PlayableNote intact for
+ * SVG notehead highlighting.
+ */
+export function mergeTiedNotes(
+  notes: PlayableNote[],
+  tiedContinuationIds: Set<string>
+): PlayableNote[] {
+  const activeChainByPitch = new Map<number, PlayableNote[]>();
+
+  for (const note of notes) {
+    const chain = activeChainByPitch.get(note.midiPitch);
+    const root = chain?.[0];
+    const rootEnd = root ? (root.audioEndQstamp ?? root.endQstamp) : -Infinity;
+    const gap = note.startQstamp - rootEnd;
+
+    if (
+      tiedContinuationIds.has(note.noteId) &&
+      chain &&
+      root &&
+      gap >= -0.02 &&
+      gap <= 0.06
+    ) {
+      const chainEnd = Math.max(rootEnd, note.endQstamp);
+      for (const n of chain) {
+        n.audioEndQstamp = chainEnd;
+      }
+      note.audioEndQstamp = chainEnd;
+      note.isTiedContinuation = true;
+      chain.push(note);
+    } else {
+      note.audioEndQstamp = note.endQstamp;
+      note.isTiedContinuation = false;
+      activeChainByPitch.set(note.midiPitch, [note]);
+    }
+  }
+
+  return notes;
 }
 
 /**
@@ -387,6 +500,13 @@ export function buildPlaybackScore(tk: VerovioInstance, xml?: string): PlaybackS
 
   notes.sort((a, b) => a.startQstamp - b.startQstamp);
 
+  if (xml) {
+    const tiedContinuationIds = parseTiedContinuationIds(xml);
+    if (tiedContinuationIds.size > 0) {
+      mergeTiedNotes(notes, tiedContinuationIds);
+    }
+  }
+
   // Build unique visual measure dropdown list (ordered as printed in score)
   const measures: MeasurePoint[] = visualMeasures.map((vm, idx) => ({
     measureNumber: vm.printedNumber,
@@ -629,9 +749,15 @@ export class ScorePlayer {
       const noteStartTime = this.audioStartTime + (note.startQstamp - this.startQstamp) * spq;
       if (noteStartTime > horizonTime) break;
 
-      const noteDurSec = Math.max(0.06, (note.endQstamp - note.startQstamp) * spq * 0.94);
-      const soundingMidi = note.midiPitch + this.options.pitchOffsetSemitones;
-      sharedTrumpetSynth.scheduleNote(soundingMidi, noteStartTime, noteDurSec, 0.85);
+      // Skip re-articulating tied continuations unless the user explicitly started playback on this note
+      const startedMidTie =
+        Boolean(note.isTiedContinuation) && Math.abs(note.startQstamp - this.startQstamp) <= 0.01;
+      if (!note.isTiedContinuation || startedMidTie) {
+        const effectiveEndQ = note.audioEndQstamp ?? note.endQstamp;
+        const noteDurSec = Math.max(0.06, (effectiveEndQ - note.startQstamp) * spq * 0.94);
+        const soundingMidi = note.midiPitch + this.options.pitchOffsetSemitones;
+        sharedTrumpetSynth.scheduleNote(soundingMidi, noteStartTime, noteDurSec, 0.85);
+      }
       this.nextNoteIdx++;
     }
 
