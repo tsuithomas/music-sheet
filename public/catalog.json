@@ -210,6 +210,16 @@
     "notes": "Felix Mendelssohn · Range E4–G5 · 10 mm."
   },
   {
+    "id": "ezekiel-s-rag",
+    "title": "Ezekiel's Rag",
+    "file": "Ezekiel's Rag.musicxml",
+    "level": "Intermediate",
+    "songType": "Jazz",
+    "ensemble": "Solo",
+    "defaultKey": "C major",
+    "notes": "Forton Music (2014) · Swing Quavers · Range C4–G5 · 42 mm."
+  },
+  {
     "id": "five-a-day-duet",
     "title": "Five a Day (Duet)",
     "file": "Five a Day - Dave McKeown.musicxml",

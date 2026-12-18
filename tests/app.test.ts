@@ -20,7 +20,7 @@ describe('dist/catalog.json integrity (merged scores & identified pieces)', () =
   const catalog: CatalogEntry[] = JSON.parse(fs.readFileSync(CATALOG_PATH, 'utf-8'));
 
   it('contains all 73 merged songs with valid schema and existing sheet files', () => {
-    expect(catalog.length).toBe(73);
+    expect(catalog.length).toBe(74);
 
     for (const entry of catalog) {
       expect(entry.id).toBeTruthy();
